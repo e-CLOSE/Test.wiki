@@ -1,4 +1,4 @@
 ## Sidebar test
 
-[[NewPage1]]
+[[Home]]
 > [[NewPage1]]
