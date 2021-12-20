@@ -1,4 +1,5 @@
 # Welcome to the Test wiki!
+## Example of header two
 
 [e-CLOSE](https://eclose.eu)
 
